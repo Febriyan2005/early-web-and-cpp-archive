@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Storage</title>
+</head>
+<body>
+  <h1>Halo Visitor!</h1>
+  <a href="" onclick="gantinama">Ganti Nama</a>
+  
+  <script>
+    const judul = document.querySelector('h1');
+    
+    let nama = localStorage.getItem('nama');
+    if (!nama) {
+      nama = prompt('Masukan nama anda: ');
+      localStorage.setItem('nama', nama);
+    }
+    
+    
+    judul.inner.HTML = 'Halo, ${nama}!';
+    
+    //Ganti nama
+const gantinama = (e) => {
+  nama = prompt('masukan nama baru anda: ');
+  localStorage.setItem('nama', nama);
+  e.preventDevault();
+  }
+    </script>
+
+
+</body>
+</html>

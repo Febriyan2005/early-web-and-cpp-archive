@@ -1,0 +1,17 @@
+# Compiled C++ executables and object files
+*.exe
+*.out
+*.o
+*.obj
+
+# Excluded commercial media formats
+*.mp3
+*.opus
+*.wav
+*.mp4
+
+# Editor & OS files
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini

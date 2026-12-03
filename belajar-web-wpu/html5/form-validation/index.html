@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=, initial-scale=1.0">
+  <title>Belajar Form Falidasion</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <form action="" method="post" autocomplete="off" novalidate>
+    <div>
+      <label for="nama">Masukan Nama:</label>
+      <input type="text" name="nama" id="nama" autofocus required minlength="5" maxlength="7" oninvalid="this.setCustomValidity('Ini harus di isi')">
+    </div>
+
+    <div>
+      <label for="email">Masukan E-mail:</label>
+      <input type="email" name="email" id="email">
+    </div>
+
+    <div>
+      <label for="nohp">Masukan No. Hp:</label>
+      <input type="tel" name="nohp" id="nohp">
+    </div>
+
+    <div>
+      <label for="website">Masukan URL Website:</label>
+      <input type="url" name="website" id="website">
+    </div>
+
+    <div>
+      <label for="angka">Masukan Angka:</label>
+      <input type="number" name="angka" id="angka" min="5" max="100" step="5">
+    </div>
+
+    <div>
+      <label for="angka">Masukan Angka:</label>
+      <input type="range" name="angka" id="angka">
+    </div>
+
+    <div>
+      <label for="tanggal">Masukan Angka:</label>
+      <input type="date" name="tanggal" id="tanggal">
+    </div>
+
+    <div>
+      <label for="warna">Masukan Angka:</label>
+      <input type="color" name="warna" id="warna">
+    </div>
+
+    <div>
+      <label for="kodepos">Masukan Kodepos:</label>
+      <input type="text" name="kodepos" id="kodpos" pattern="^([1-9])[0-9]{4}$">
+    </div>
+
+
+    <div>
+      <button type="submit" >Kirim</button>
+    </div>
+
+  </form>
+</body>
+</html>
